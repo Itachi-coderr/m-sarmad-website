@@ -1,0 +1,8 @@
+# www.robotstxt.org/
+# Robots file for M Sarmad Digital Marketing Lahore
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://msarmad.com/sitemap.xml
